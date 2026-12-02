@@ -51,7 +51,13 @@ h3 { color: var(--blue); margin: 0 0 8px; }
   display: flex; align-items: center; justify-content: center; overflow: hidden;
   border: 6px solid white; box-shadow: 0 8px 25px rgba(24,50,75,.12);
 }
-.profile img { width: 100%; height: 100%; min-height: 280px; object-fit: cover; }
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+} 
 .initials { font-size: 5rem; font-weight: 800; color: var(--blue); }
 .button {
   display: inline-block; margin-top: 18px; background: var(--blue); color: white;
